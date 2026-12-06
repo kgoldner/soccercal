@@ -630,11 +630,11 @@ def _build_existing(lines: list, tz: ZoneInfo) -> ExistingEvent:
     )
 
 
-WOMENS_PREFIX = "Womens: "
+WOMENS_PREFIX = "Women's: "
 
 
 def bare_title(title: str) -> str:
-    return title.removeprefix(WOMENS_PREFIX)
+    return title.removeprefix(WOMENS_PREFIX).removeprefix("Womens: ")
 
 
 def calendar_title(title: str, womens: bool) -> str:
@@ -984,11 +984,11 @@ def merge(cfg: dict, fixtures: list, existing: dict, fetched_ok: set,
         womens = bool(re.search(r"\b(w|women|womens|femenino|feminine|frauen)\b", labels))
         if not womens:
             womens = bool(uswnt_alias_key(ev.summary, ev.start, False))
-        if womens and ev.summary and not ev.summary.startswith(WOMENS_PREFIX):
+        if womens and ev.summary and calendar_title(ev.summary, True) != ev.summary:
             # Leave all other properties, including the UID and original notes, intact.
             lines = [line for line in ev.lines if not line.startswith(
                 ("SUMMARY:", "DTSTAMP:", "SEQUENCE:", "X-SOCCERCAL-FP:"))]
-            lines.extend([f"SUMMARY:{WOMENS_PREFIX}{ev.summary}", f"DTSTAMP:{stamp}",
+            lines.extend([f"SUMMARY:{calendar_title(ev.summary, True)}", f"DTSTAMP:{stamp}",
                           f"SEQUENCE:{ev.sequence + 1}"])
             stats.updated += 1
         else:

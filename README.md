@@ -7,7 +7,7 @@ up changes on its own.
 **The rule that matters:** a match that has already kicked off is never added.
 New fixtures are only inserted while they are still in the future, so the
 calendar fills forward as draws are made and never back-fills history you didn't
-have. Existing event IDs are retained when dates move. Previously saved fixtures can receive verified corrections and Womens title labels without backfilling missing historical fixtures.
+have. Existing event IDs are retained when dates move. Previously saved fixtures can receive verified corrections and Women's title labels without backfilling missing historical fixtures.
 
 ## What it tracks
 
@@ -47,7 +47,7 @@ below.
 
 The GitHub workflow refreshes daily and can also be run manually under Actions → Refresh soccer calendar. It verifies the test suite and Premier League feed before pushing changes to the same subscription URL. The hosted refresh preserves unmatched events rather than deleting them on a potentially incomplete feed; a moved fixture with the same ESPN ID replaces the old time. If switching from an installed Mac job, stop that job once the hosted run succeeds to avoid two publishers.
 
-Women’s fixtures show `Womens: ` at the start of the event title.
+Women’s fixtures show `Women's: ` at the start of the event title.
 
 For local-only publishing, a launchd job on the Mac (`com.soccercal.refresh`) runs
 `refresh_and_publish.sh` at 07:15 local time daily. That script:

@@ -772,9 +772,9 @@ DESCRIPTION:Competition: Women's International Friendly\nU.S. streaming/bro
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SOCCERCAL-COMP:fifa.friendly.w
-SUMMARY:Womens: United States vs Spain
-DTSTAMP:20261206T024003Z
-SEQUENCE:5
+SUMMARY:Women's: United States vs Spain
+DTSTAMP:20261206T031004Z
+SEQUENCE:6
 END:VEVENT
 BEGIN:VEVENT
 UID:26fdb99cd1c79acadefb6795@soccer-calendar.local
@@ -906,9 +906,9 @@ DESCRIPTION:Competition: Women's International Friendly\nU.S. streaming/bro
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SOCCERCAL-COMP:fifa.friendly.w
-SUMMARY:Womens: United States vs Spain
-DTSTAMP:20261206T024003Z
-SEQUENCE:5
+SUMMARY:Women's: United States vs Spain
+DTSTAMP:20261206T031004Z
+SEQUENCE:6
 END:VEVENT
 BEGIN:VEVENT
 UID:595ad89a0e5f2973dfb298a3@soccer-calendar.local

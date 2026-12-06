@@ -1283,7 +1283,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:86065c0c707c00cb310c0ac6@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401882819
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Racing Santander vs Real Madrid
 CATEGORIES:LaLiga
 DTSTART;TZID=America/New_York:20261101T101500
@@ -1293,13 +1293,13 @@ DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
  ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
  n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
  e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshe
- d daily.
+  weeks.\nESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture
+  feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:fc3523cbd109
+X-SOCCERCAL-FP:a5ff60b2610e
 END:VEVENT
 BEGIN:VEVENT
 UID:28ee4dc6b9943447802aa8cb@soccer-calendar.local
@@ -1524,7 +1524,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ca60ccf4c174f8dd8663f9fe@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401882808
-DTSTAMP:20261012T111504Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Valencia vs Real Madrid
 CATEGORIES:LaLiga
 DTSTART;TZID=America/New_York:20261107T150000
@@ -1534,13 +1534,13 @@ DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
  ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
  n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
  e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshe
- d daily.
+  weeks.\nESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture
+  feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:acc15681ad7e
+X-SOCCERCAL-FP:cd82d322c56a
 END:VEVENT
 BEGIN:VEVENT
 UID:55b3476ab93cb410aeef8469@soccer-calendar.local
@@ -1659,24 +1659,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:babf6a38ee96b248d6edebab@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401882798
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Real Madrid vs Celta Vigo
 CATEGORIES:LaLiga
-DTSTART;TZID=America/New_York:20261122T150000
-DTEND;TZID=America/New_York:20261122T170000
+DTSTART;TZID=America/New_York:20261121T150000
+DTEND;TZID=America/New_York:20261121T170000
 LOCATION:Santiago Bernabéu\, Madrid\, Spain
 DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
  ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
  n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
  e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
+  weeks.\nESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture
+  feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:88f2aec85cd0
+X-SOCCERCAL-FP:9524a9e78bf7
 END:VEVENT
 BEGIN:VEVENT
 UID:a13e1146182ff3aff6fb1572@soccer-calendar.local
@@ -1826,6 +1825,27 @@ X-SOCCERCAL-COMP:uefa.champions
 X-SOCCERCAL-FP:6054de08a8df
 END:VEVENT
 BEGIN:VEVENT
+UID:85b49d29d0f77b04b072c6a7@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401882789
+DTSTAMP:20261206T192214Z
+SUMMARY:Real Madrid vs Alavés
+CATEGORIES:LaLiga
+DTSTART;TZID=America/New_York:20261128T150000
+DTEND;TZID=America/New_York:20261128T170000
+LOCATION:Santiago Bernabéu\, Madrid\, Spain
+DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
+ ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
+ n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
+ e - no recording needed. Replays typically stay up for about three to four
+  weeks.\nESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture
+  feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:esp.1
+X-SOCCERCAL-FP:e71d705645b0
+END:VEVENT
+BEGIN:VEVENT
 UID:8b97bf0f8ebfda888e299174@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878753
 DTSTAMP:20261011T111611Z
@@ -1850,59 +1870,34 @@ X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:cbe44aef89f4
 END:VEVENT
 BEGIN:VEVENT
-UID:85b49d29d0f77b04b072c6a7@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401882789
-DTSTAMP:20261011T111611Z
-SUMMARY:Real Madrid vs Alavés
+UID:4b654b705975f556c781eb87@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401882698
+DTSTAMP:20261206T192214Z
+SUMMARY:Real Sociedad vs Real Madrid
 CATEGORIES:LaLiga
-DTSTART;TZID=America/New_York:20261129T150000
-DTEND;TZID=America/New_York:20261129T170000
-LOCATION:Santiago Bernabéu\, Madrid\, Spain
+DTSTART;TZID=America/New_York:20261202T130000
+DTEND;TZID=America/New_York:20261202T150000
+LOCATION:Reale Arena\, San Sebastian\, Spain
 DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
  ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
  n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
  e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
+  weeks.\nESPN-listed carriers: ESPN2\, ESPN Deportes\, ESPN+\nSource: ESPN
+  fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:3794edce16cb
-END:VEVENT
-BEGIN:VEVENT
-UID:adedf3a9f543d2ea6eaa7899@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401878750
-DTSTAMP:20261011T111611Z
-SUMMARY:Brentford vs Arsenal
-CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20261202T150000
-DTEND;TZID=America/New_York:20261202T170000
-LOCATION:Gtech Community Stadium\, Brentford\, England
-DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
- Telemundo: availability varies by match\; USA/NBC linear matches can also 
- be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
- to kickoff.\nReplay: Peacock posts full-match replays of matches it stream
- s or that air on NBC\, usually shortly after full time. Matches carried on
-  USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
- rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:a1fb499d263a
+X-SOCCERCAL-FP:abdedf07fad7
 END:VEVENT
 BEGIN:VEVENT
 UID:a300781126d208163aeaf8a9@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879218
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Manchester City vs Leeds United
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20261202T150000
-DTEND;TZID=America/New_York:20261202T170000
+DTSTART;TZID=America/New_York:20261202T143000
+DTEND;TZID=America/New_York:20261202T163000
 LOCATION:Etihad Stadium\, Manchester\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -1911,22 +1906,22 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: Pea
+ cock\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:897e35fb7e48
+X-SOCCERCAL-FP:db94c68a4414
 END:VEVENT
 BEGIN:VEVENT
-UID:a06066abe2e051af9295c760@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401879214
-DTSTAMP:20261011T111611Z
-SUMMARY:Brentford vs Manchester City
+UID:adedf3a9f543d2ea6eaa7899@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401878750
+DTSTAMP:20261206T192214Z
+SUMMARY:Brentford vs Arsenal
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20261205T100000
-DTEND;TZID=America/New_York:20261205T120000
+DTSTART;TZID=America/New_York:20261202T151500
+DTEND;TZID=America/New_York:20261202T171500
 LOCATION:Gtech Community Stadium\, Brentford\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -1935,13 +1930,13 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: Pea
+ cock\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:5d360c9cff9d
+X-SOCCERCAL-FP:6259bac3b656
 END:VEVENT
 BEGIN:VEVENT
 UID:0b0d19f76c571de9e898d698@soccer-calendar.local
@@ -1963,6 +1958,51 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SOCCERCAL-COMP:fifa.friendly
 X-SOCCERCAL-FP:867c8a6e67e0
+END:VEVENT
+BEGIN:VEVENT
+UID:a06066abe2e051af9295c760@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401879214
+DTSTAMP:20261206T192214Z
+SUMMARY:Brentford vs Manchester City
+CATEGORIES:Premier League
+DTSTART;TZID=America/New_York:20261205T150000
+DTEND;TZID=America/New_York:20261205T170000
+LOCATION:Gtech Community Stadium\, Brentford\, England
+DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
+ Telemundo: availability varies by match\; USA/NBC linear matches can also 
+ be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
+ to kickoff.\nReplay: Peacock posts full-match replays of matches it stream
+ s or that air on NBC\, usually shortly after full time. Matches carried on
+  USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
+ rary after the Versant spin-off - for those\, record the linear broadcast 
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: Pea
+ cock\nSource: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:eng.1
+X-SOCCERCAL-FP:655cddea37b8
+END:VEVENT
+BEGIN:VEVENT
+UID:0c0d5be3b5a4735b6368e032@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401882785
+DTSTAMP:20261206T192214Z
+SUMMARY:Athletic Club vs Real Madrid
+CATEGORIES:LaLiga
+DTSTART;TZID=America/New_York:20261206T101500
+DTEND;TZID=America/New_York:20261206T121500
+LOCATION:San Mamés\, Bilbao\, Spain
+DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
+ ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
+ n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
+ e - no recording needed. Replays typically stay up for about three to four
+  weeks.\nESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture
+  feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:esp.1
+X-SOCCERCAL-FP:74680fbfce24
 END:VEVENT
 BEGIN:VEVENT
 UID:2bae26cd9230dff63f9b7b59@soccer-calendar.local
@@ -1987,28 +2027,6 @@ TRANSP:TRANSPARENT
 SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:34fc2dab90a4
-END:VEVENT
-BEGIN:VEVENT
-UID:0c0d5be3b5a4735b6368e032@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401882785
-DTSTAMP:20261011T111611Z
-SUMMARY:Athletic Club vs Real Madrid
-CATEGORIES:LaLiga
-DTSTART;TZID=America/New_York:20261206T150000
-DTEND;TZID=America/New_York:20261206T170000
-LOCATION:San Mamés\, Bilbao\, Spain
-DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
- ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
- n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
- e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:6c8434bf7aa4
 END:VEVENT
 BEGIN:VEVENT
 UID:04e1f7c49acb80e1f8f88851@soccer-calendar.local
@@ -2116,37 +2134,13 @@ X-SOCCERCAL-COMP:uefa.champions
 X-SOCCERCAL-FP:e4bc114d05e4
 END:VEVENT
 BEGIN:VEVENT
-UID:681b747ae0a22ca30ada57c5@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401878746
-DTSTAMP:20261011T111611Z
-SUMMARY:Arsenal vs AFC Bournemouth
-CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20261212T100000
-DTEND;TZID=America/New_York:20261212T120000
-LOCATION:Emirates Stadium\, London\, England
-DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
- Telemundo: availability varies by match\; USA/NBC linear matches can also 
- be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
- to kickoff.\nReplay: Peacock posts full-match replays of matches it stream
- s or that air on NBC\, usually shortly after full time. Matches carried on
-  USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
- rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:15c06164a0e2
-END:VEVENT
-BEGIN:VEVENT
 UID:b827573825b1fd1ecaf3fcae@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878742
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Manchester City vs Chelsea
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20261212T100000
-DTEND;TZID=America/New_York:20261212T120000
+DTSTART;TZID=America/New_York:20261212T123000
+DTEND;TZID=America/New_York:20261212T143000
 LOCATION:Etihad Stadium\, Manchester\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -2159,40 +2153,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:72b07ab842bb
+X-SOCCERCAL-FP:833f6ccc60d7
 END:VEVENT
 BEGIN:VEVENT
-UID:f8efc51321407db965081549@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401882769
-DTSTAMP:20261011T111611Z
-SUMMARY:Real Madrid vs Osasuna
-CATEGORIES:LaLiga
-DTSTART;TZID=America/New_York:20261213T150000
-DTEND;TZID=America/New_York:20261213T170000
-LOCATION:Santiago Bernabéu\, Madrid\, Spain
-DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
- ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
- n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
- e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:0a15fc357cbe
-END:VEVENT
-BEGIN:VEVENT
-UID:8b5312822a5fa707fc873fd9@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401879204
-DTSTAMP:20261011T111611Z
-SUMMARY:Arsenal vs Manchester United
+UID:681b747ae0a22ca30ada57c5@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401878746
+DTSTAMP:20261206T192214Z
+SUMMARY:Arsenal vs AFC Bournemouth
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20261219T100000
-DTEND;TZID=America/New_York:20261219T120000
+DTSTART;TZID=America/New_York:20261213T090000
+DTEND;TZID=America/New_York:20261213T110000
 LOCATION:Emirates Stadium\, London\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -2205,9 +2177,88 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:c0579073e1de
+X-SOCCERCAL-FP:d1657f0b41e4
+END:VEVENT
+BEGIN:VEVENT
+UID:f8efc51321407db965081549@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401882769
+DTSTAMP:20261206T192214Z
+SUMMARY:Real Madrid vs Osasuna
+CATEGORIES:LaLiga
+DTSTART;TZID=America/New_York:20261213T150000
+DTEND;TZID=America/New_York:20261213T170000
+LOCATION:Santiago Bernabéu\, Madrid\, Spain
+DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
+ ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
+ n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
+ e - no recording needed. Replays typically stay up for about three to four
+  weeks.\nESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture
+  feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:esp.1
+X-SOCCERCAL-FP:f7f24204a6f4
+END:VEVENT
+BEGIN:VEVENT
+UID:94a299974ca504df09bde2c6@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401932185
+DTSTAMP:20261206T192214Z
+SUMMARY:Manchester City vs Bradford City
+CATEGORIES:Carabao Cup
+DTSTART;TZID=America/New_York:20261215T150000
+DTEND;TZID=America/New_York:20261215T170000
+LOCATION:Etihad Stadium\, Manchester\, England
+DESCRIPTION:Competition: Carabao Cup\nU.S. streaming/broadcast: Carabao Cup
+  (EFL Cup) matches stream in the U.S. on Paramount+.\nReplay: On demand on
+  Paramount+ almost immediately after the final whistle\, on any plan - no 
+ recording needed. Condensed replays are posted alongside it.\nESPN-listed 
+ carriers: Paramount+\nSource: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:eng.league_cup
+X-SOCCERCAL-FP:db835443177f
+END:VEVENT
+BEGIN:VEVENT
+UID:91a90e6eb93040f1278dab3a@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401931554
+DTSTAMP:20261206T192214Z
+SUMMARY:Paris Saint-Germain vs TBD Away
+CATEGORIES:FIFA Intercontinental Cup
+DTSTART;TZID=America/New_York:20261216T110000
+DTEND;TZID=America/New_York:20261216T130000
+LOCATION:Ahmad bin Ali Stadium\, Doha\, Qatar
+DESCRIPTION:Competition: FIFA Intercontinental Cup\nU.S. streaming/broadcas
+ t: FIFA Club World Cup U.S. coverage has been on DAZN with select matches 
+ on linear partners\; confirm nearer the tournament.\nReplay: Depends on wh
+ ich carrier picks the match up. If it lands on a streaming service you sub
+ scribe to\, expect an on-demand replay\; if it airs only on a linear chann
+ el\, record it to rewatch.\nSource: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:fifa.intercontinental_cup
+X-SOCCERCAL-FP:d6c2d0865472
+END:VEVENT
+BEGIN:VEVENT
+UID:c20744338b1ed6b8814365c5@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401938083
+DTSTAMP:20261206T192214Z
+SUMMARY:Real Ávila vs Real Madrid
+CATEGORIES:Copa del Rey
+DTSTART;TZID=America/New_York:20261217T150000
+DTEND;TZID=America/New_York:20261217T170000
+LOCATION:Municipal Adolfo Suárez\, Ávila\, Spain
+DESCRIPTION:Competition: Copa del Rey\nU.S. streaming/broadcast: Copa del R
+ ey streams in the U.S. on ESPN Unlimited.\nReplay: On demand in the ESPN a
+ pp after the final whistle - no recording needed. Replays typically stay u
+ p for about three to four weeks.\nESPN-listed carriers: ESPN+\nSource: ESP
+ N fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:esp.copa_del_rey
+X-SOCCERCAL-FP:493f41d4f616
 END:VEVENT
 BEGIN:VEVENT
 UID:ebeb798c26304dbd2dcea006@soccer-calendar.local
@@ -2234,9 +2285,33 @@ X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:585cfa13285c
 END:VEVENT
 BEGIN:VEVENT
+UID:8b5312822a5fa707fc873fd9@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401879204
+DTSTAMP:20261206T192214Z
+SUMMARY:Arsenal vs Manchester United
+CATEGORIES:Premier League
+DTSTART;TZID=America/New_York:20261220T113000
+DTEND;TZID=America/New_York:20261220T133000
+LOCATION:Emirates Stadium\, London\, England
+DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
+ Telemundo: availability varies by match\; USA/NBC linear matches can also 
+ be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
+ to kickoff.\nReplay: Peacock posts full-match replays of matches it stream
+ s or that air on NBC\, usually shortly after full time. Matches carried on
+  USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
+ rary after the Versant spin-off - for those\, record the linear broadcast 
+ (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
+ \, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:eng.1
+X-SOCCERCAL-FP:96d65e934c0f
+END:VEVENT
+BEGIN:VEVENT
 UID:93b01ed625f22e098510644c@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401882763
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Deportivo vs Real Madrid
 CATEGORIES:LaLiga
 DTSTART;TZID=America/New_York:20261220T150000
@@ -2246,14 +2321,13 @@ DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
  ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
  n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
  e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
+  weeks.\nESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshe
+ d daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:f14ca32f6f30
+X-SOCCERCAL-FP:f2440fcff99d
 END:VEVENT
 BEGIN:VEVENT
 UID:85e5e7d6350085bd180574e7@soccer-calendar.local
@@ -2376,6 +2450,27 @@ X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:17e05f27bfb1
 END:VEVENT
 BEGIN:VEVENT
+UID:2e9cc7e3656075f66514c1a0@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401882749
+DTSTAMP:20261206T192214Z
+SUMMARY:Real Madrid vs Getafe
+CATEGORIES:LaLiga
+DTSTART;TZID=America/New_York:20270103T101500
+DTEND;TZID=America/New_York:20270103T121500
+LOCATION:Santiago Bernabéu\, Madrid\, Spain
+DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
+ ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
+ n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
+ e - no recording needed. Replays typically stay up for about three to four
+  weeks.\nESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshe
+ d daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:esp.1
+X-SOCCERCAL-FP:9d2b4780e7ab
+END:VEVENT
+BEGIN:VEVENT
 UID:063f3188a8c05dce8a01a1bb@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879180
 DTSTAMP:20261011T111611Z
@@ -2398,28 +2493,6 @@ TRANSP:TRANSPARENT
 SEQUENCE:2
 X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:377f22560b3f
-END:VEVENT
-BEGIN:VEVENT
-UID:2e9cc7e3656075f66514c1a0@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401882749
-DTSTAMP:20261011T111611Z
-SUMMARY:Real Madrid vs Getafe
-CATEGORIES:LaLiga
-DTSTART;TZID=America/New_York:20270103T150000
-DTEND;TZID=America/New_York:20270103T170000
-LOCATION:Santiago Bernabéu\, Madrid\, Spain
-DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
- ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
- n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
- e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:bc848fbb6e9b
 END:VEVENT
 BEGIN:VEVENT
 UID:57e74b61d884c0da1d07192b@soccer-calendar.local
@@ -2711,11 +2784,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f386445f1e45aca3a2639f18@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878720
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Arsenal vs Newcastle United
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270123T100000
-DTEND;TZID=America/New_York:20270123T120000
+DTSTART;TZID=America/New_York:20270123T123000
+DTEND;TZID=America/New_York:20270123T143000
 LOCATION:Emirates Stadium\, London\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -2728,18 +2801,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:cce60d00877b
+X-SOCCERCAL-FP:ecb560a994cb
 END:VEVENT
 BEGIN:VEVENT
 UID:cdebc24d5591ae82bfe541f9@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879164
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Brighton & Hove Albion vs Manchester City
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270123T100000
-DTEND;TZID=America/New_York:20270123T120000
+DTSTART;TZID=America/New_York:20270123T150000
+DTEND;TZID=America/New_York:20270123T170000
 LOCATION:American Express Stadium\, Falmer\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -2752,9 +2825,9 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:fe69394d8c34
+X-SOCCERCAL-FP:a80ef83af18a
 END:VEVENT
 BEGIN:VEVENT
 UID:6ffa93837da6ac386324ae01@soccer-calendar.local
@@ -2928,11 +3001,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:985642e1011cc02c4f43edd6@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879154
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261206T192214Z
 SUMMARY:Manchester City vs Arsenal
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270130T100000
-DTEND;TZID=America/New_York:20270130T120000
+DTSTART;TZID=America/New_York:20270131T113000
+DTEND;TZID=America/New_York:20270131T133000
 LOCATION:Etihad Stadium\, Manchester\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -2945,9 +3018,9 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:f8add48032ff
+X-SOCCERCAL-FP:fa221b3145f2
 END:VEVENT
 BEGIN:VEVENT
 UID:788b555c9f45a6b8b718d064@soccer-calendar.local
@@ -3056,28 +3129,6 @@ TRANSP:TRANSPARENT
 SEQUENCE:2
 X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:514535803bbe
-END:VEVENT
-BEGIN:VEVENT
-UID:4b654b705975f556c781eb87@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401882698
-DTSTAMP:20261011T111611Z
-SUMMARY:Real Sociedad vs Real Madrid
-CATEGORIES:LaLiga
-DTSTART;TZID=America/New_York:20270207T150000
-DTEND;TZID=America/New_York:20270207T170000
-LOCATION:Reale Arena\, San Sebastian\, Spain
-DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
- ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
- n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
- e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:5e81d1425e15
 END:VEVENT
 BEGIN:VEVENT
 UID:920fefcb7fecdef68558a970@soccer-calendar.local
@@ -3498,6 +3549,87 @@ TRANSP:TRANSPARENT
 SEQUENCE:2
 X-SOCCERCAL-COMP:esp.1
 X-SOCCERCAL-FP:fc72463192c9
+END:VEVENT
+BEGIN:VEVENT
+UID:f683975f59dbae9a271b70ed@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401936091
+DTSTAMP:20261206T192214Z
+SUMMARY:Norway vs England
+CATEGORIES:UEFA Nations League
+DTSTART;TZID=America/New_York:20270327T130000
+DTEND;TZID=America/New_York:20270327T150000
+DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
+  Sports holds the U.S. rights\; most midweek fixtures stream via Fox's sub
+ -licensing partners\, with marquee matches on FS1/FS2. Spanish-language co
+ verage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer c
+ overage on demand\; if this one lands only on FS1/FS2 through a pay-TV pac
+ kage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSou
+ rce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.nations
+X-SOCCERCAL-FP:e303d076c8ff
+END:VEVENT
+BEGIN:VEVENT
+UID:36a864993d9dbae56656c5ff@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401936098
+DTSTAMP:20261206T192214Z
+SUMMARY:Republic of Ireland vs Croatia
+CATEGORIES:UEFA Nations League
+DTSTART;TZID=America/New_York:20270327T154500
+DTEND;TZID=America/New_York:20270327T174500
+DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
+  Sports holds the U.S. rights\; most midweek fixtures stream via Fox's sub
+ -licensing partners\, with marquee matches on FS1/FS2. Spanish-language co
+ verage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer c
+ overage on demand\; if this one lands only on FS1/FS2 through a pay-TV pac
+ kage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSou
+ rce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.nations
+X-SOCCERCAL-FP:a292e205934a
+END:VEVENT
+BEGIN:VEVENT
+UID:4d5ba264b688de9da153a62b@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401936085
+DTSTAMP:20261206T192214Z
+SUMMARY:Croatia vs Republic of Ireland
+CATEGORIES:UEFA Nations League
+DTSTART;TZID=America/New_York:20270330T144500
+DTEND;TZID=America/New_York:20270330T164500
+DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
+  Sports holds the U.S. rights\; most midweek fixtures stream via Fox's sub
+ -licensing partners\, with marquee matches on FS1/FS2. Spanish-language co
+ verage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer c
+ overage on demand\; if this one lands only on FS1/FS2 through a pay-TV pac
+ kage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSou
+ rce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.nations
+X-SOCCERCAL-FP:c28258bdfa08
+END:VEVENT
+BEGIN:VEVENT
+UID:b55715334c4e8335596856ba@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401936090
+DTSTAMP:20261206T192214Z
+SUMMARY:England vs Norway
+CATEGORIES:UEFA Nations League
+DTSTART;TZID=America/New_York:20270330T144500
+DTEND;TZID=America/New_York:20270330T164500
+LOCATION:Wembley Stadium\, London\, England
+DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
+  Sports holds the U.S. rights\; most midweek fixtures stream via Fox's sub
+ -licensing partners\, with marquee matches on FS1/FS2. Spanish-language co
+ verage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer c
+ overage on demand\; if this one lands only on FS1/FS2 through a pay-TV pac
+ kage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSou
+ rce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.nations
+X-SOCCERCAL-FP:bb66293498bc
 END:VEVENT
 BEGIN:VEVENT
 UID:745ce7f5239329620c31e9ae@soccer-calendar.local

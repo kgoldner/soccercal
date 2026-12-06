@@ -630,6 +630,18 @@ def _build_existing(lines: list, tz: ZoneInfo) -> ExistingEvent:
     )
 
 
+WOMENS_PREFIX = "Womens: "
+
+
+def bare_title(title: str) -> str:
+    return title.removeprefix(WOMENS_PREFIX)
+
+
+def calendar_title(title: str, womens: bool) -> str:
+    title = bare_title(title)
+    return WOMENS_PREFIX + title if womens else title
+
+
 def uswnt_alias_key(summary: str, start: "datetime | None", women: bool) -> str:
     """Match the explicit USWNT alias only in women's fixtures at exact kickoff.
 
@@ -637,7 +649,7 @@ def uswnt_alias_key(summary: str, start: "datetime | None", women: bool) -> str:
     """
     if not start:
         return ""
-    sides = re.split(r"\s+vs\.?\s+|\s+v\s+", summary, flags=re.I)
+    sides = re.split(r"\s+vs\.?\s+|\s+v\s+", bare_title(summary), flags=re.I)
     if len(sides) != 2:
         return ""
     names = [normalize(side) for side in sides]
@@ -654,7 +666,7 @@ def existing_legacy_key(ev: ExistingEvent) -> str:
     (opaque UIDs) can be recognised and replaced rather than duplicated."""
     if not ev.start:
         return ""
-    s = ev.summary.replace("\\,", ",")
+    s = bare_title(ev.summary).replace("\\,", ",")
     parts = re.split(r"\s+vs\.?\s+|\s+v\s+", s, flags=re.I)
     if len(parts) != 2:
         return ""
@@ -736,9 +748,10 @@ def event_lines(fx: Fixture, cfg: dict, tz: ZoneInfo, dtstamp: str,
     local_start = fx.start_utc.astimezone(tz)
     local_end = local_start + timedelta(minutes=dur)
     desc = build_description(fx, cfg.get("broadcast_map", {}))
+    title = calendar_title(fx.summary(), _is_womens(fx))
     fp = hashlib.sha1(
         "|".join([
-            fx.summary(), local_start.strftime("%Y%m%dT%H%M%S"),
+            title, local_start.strftime("%Y%m%dT%H%M%S"),
             fx.venue, desc, fx.status,
         ]).encode("utf-8")
     ).hexdigest()[:12]
@@ -747,7 +760,7 @@ def event_lines(fx: Fixture, cfg: dict, tz: ZoneInfo, dtstamp: str,
         f"UID:{fx.uid()}",
         f"X-SOCCERCAL-ESPN-ID:{fx.espn_id}",
         f"DTSTAMP:{dtstamp}",
-        f"SUMMARY:{esc(fx.summary())}",
+        f"SUMMARY:{esc(title)}",
         f"CATEGORIES:{esc(fx.comp_name)}",
         f"DTSTART;TZID={cfg['timezone']}:{local_start.strftime('%Y%m%dT%H%M%S')}",
         f"DTEND;TZID={cfg['timezone']}:{local_end.strftime('%Y%m%dT%H%M%S')}",
@@ -965,8 +978,22 @@ def merge(cfg: dict, fixtures: list, existing: dict, fetched_ok: set,
             stats.pruned += 1
             stats.notes.append(f"removed: {ev.summary} (no longer in the feed)")
             continue
-        stats.preserved += 1
-        blocks.append((ev.start or datetime(1970, 1, 1, tzinfo=timezone.utc), ev.lines))
+        lines = ev.lines
+        # Apply the display-only migration even to history not returned by ESPN.
+        labels = normalize(f"{ev.comp_key} {ev.categories}")
+        womens = bool(re.search(r"\b(w|women|womens|femenino|feminine|frauen)\b", labels))
+        if not womens:
+            womens = bool(uswnt_alias_key(ev.summary, ev.start, False))
+        if womens and ev.summary and not ev.summary.startswith(WOMENS_PREFIX):
+            # Leave all other properties, including the UID and original notes, intact.
+            lines = [line for line in ev.lines if not line.startswith(
+                ("SUMMARY:", "DTSTAMP:", "SEQUENCE:", "X-SOCCERCAL-FP:"))]
+            lines.extend([f"SUMMARY:{WOMENS_PREFIX}{ev.summary}", f"DTSTAMP:{stamp}",
+                          f"SEQUENCE:{ev.sequence + 1}"])
+            stats.updated += 1
+        else:
+            stats.preserved += 1
+        blocks.append((ev.start or datetime(1970, 1, 1, tzinfo=timezone.utc), lines))
 
     blocks.sort(key=lambda b: b[0])
     return [b[1] for b in blocks], stats

@@ -110,7 +110,8 @@ def main():
           f"skipped_past={stats.skipped_past}")
     check("3 genuinely new fixtures added", stats.added == 3, f"added={stats.added}")
     check("existing Arsenal fixture matched, not duplicated",
-          stats.added + stats.updated + stats.unchanged == 4)
+          sum(sc._prop(b, "SUMMARY") == "Arsenal vs Coventry City"
+              for b in blocks) == 1)
     total = len(blocks)
     check("no duplicate Arsenal vs Coventry", total == raw_count + 3, f"total={total}")
 
@@ -142,6 +143,11 @@ def main():
     check("count unchanged after reschedule", len(blocks3) == total, f"{len(blocks3)}")
 
     print("\n[7] Prune only touches future events in fetched competitions")
+    sentinel = sc._build_existing([
+        "UID:legacy-prune-sentinel", "SUMMARY:Legacy Home vs Legacy Away",
+        "DTSTART:20270101T150000Z",
+    ], TZ)
+    reparsed[sentinel.uid] = sentinel
     blocks4, stats4 = sc.merge(cfg, fixtures, reparsed, {"eng.1"}, TZ, NOW, prune=True)
     past_kept = sum(1 for e in reparsed.values() if e.start and e.start <= NOW)
     check("past events never pruned", stats4.pruned < len(reparsed) - past_kept + 1)

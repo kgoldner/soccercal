@@ -756,8 +756,6 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2dde69aea4cddac4130ae6f0@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401890785
-DTSTAMP:20261011T111611Z
-SUMMARY:United States vs Spain
 CATEGORIES:Women's International Friendly
 DTSTART;TZID=America/New_York:20261010T143000
 DTEND;TZID=America/New_York:20261010T163000
@@ -773,9 +771,10 @@ DESCRIPTION:Competition: Women's International Friendly\nU.S. streaming/bro
  ington-dc-chester-pa
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:4
 X-SOCCERCAL-COMP:fifa.friendly.w
-X-SOCCERCAL-FP:578fa58b45e6
+SUMMARY:Womens: United States vs Spain
+DTSTAMP:20261206T024003Z
+SEQUENCE:5
 END:VEVENT
 BEGIN:VEVENT
 UID:26fdb99cd1c79acadefb6795@soccer-calendar.local
@@ -891,8 +890,6 @@ END:VEVENT
 BEGIN:VEVENT
 UID:405b77ac79f6999c61c128ec@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401890784
-DTSTAMP:20261011T111611Z
-SUMMARY:United States vs Spain
 CATEGORIES:Women's International Friendly
 DTSTART;TZID=America/New_York:20261013T190000
 DTEND;TZID=America/New_York:20261013T210000
@@ -908,9 +905,10 @@ DESCRIPTION:Competition: Women's International Friendly\nU.S. streaming/bro
  dc-chester-pa
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:4
 X-SOCCERCAL-COMP:fifa.friendly.w
-X-SOCCERCAL-FP:565410f34e85
+SUMMARY:Womens: United States vs Spain
+DTSTAMP:20261206T024003Z
+SEQUENCE:5
 END:VEVENT
 BEGIN:VEVENT
 UID:595ad89a0e5f2973dfb298a3@soccer-calendar.local
@@ -1946,30 +1944,6 @@ X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:5d360c9cff9d
 END:VEVENT
 BEGIN:VEVENT
-UID:2bae26cd9230dff63f9b7b59@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401879209
-DTSTAMP:20261011T111611Z
-SUMMARY:Tottenham Hotspur vs Arsenal
-CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20261205T100000
-DTEND;TZID=America/New_York:20261205T120000
-LOCATION:Tottenham Hotspur Stadium\, London\, England
-DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
- Telemundo: availability varies by match\; USA/NBC linear matches can also 
- be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
- to kickoff.\nReplay: Peacock posts full-match replays of matches it stream
- s or that air on NBC\, usually shortly after full time. Matches carried on
-  USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
- rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:a9ddb11ccd12
-END:VEVENT
-BEGIN:VEVENT
 UID:0b0d19f76c571de9e898d698@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401930339
 DTSTAMP:20261015T111825Z
@@ -1989,6 +1963,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SOCCERCAL-COMP:fifa.friendly
 X-SOCCERCAL-FP:867c8a6e67e0
+END:VEVENT
+BEGIN:VEVENT
+UID:2bae26cd9230dff63f9b7b59@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401879209
+DTSTAMP:20261206T024003Z
+SUMMARY:Tottenham Hotspur vs Arsenal
+CATEGORIES:Premier League
+DTSTART;TZID=America/New_York:20261206T113000
+DTEND;TZID=America/New_York:20261206T133000
+LOCATION:Tottenham Hotspur Stadium\, London\, England
+DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
+ Telemundo: availability varies by match\; USA/NBC linear matches can also 
+ be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
+ to kickoff.\nReplay: Peacock posts full-match replays of matches it stream
+ s or that air on NBC\, usually shortly after full time. Matches carried on
+  USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
+ rary after the Versant spin-off - for those\, record the linear broadcast 
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: NBC
+ \, Tele\nSource: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:eng.1
+X-SOCCERCAL-FP:34fc2dab90a4
 END:VEVENT
 BEGIN:VEVENT
 UID:0c0d5be3b5a4735b6368e032@soccer-calendar.local

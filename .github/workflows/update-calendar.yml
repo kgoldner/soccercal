@@ -1,0 +1,29 @@
+name: Refresh soccer calendar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 11 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: soccercal-publish-main
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref_name == 'main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run offline regression checks
+        run: |
+          for test in test_*.py; do python3 "$test"; done
+      - name: Refresh from ESPN
+        run: |
+          python3 soccer_cal.py --calendar soccer-calendar.ics --no-prune --verbose 2>&1 | tee "$RUNNER_TEMP/soccercal.log"
+          grep -Eq 'Premier League \[eng\.1\]: [0-9]+ fixtures, [1-9][0-9]* kept' "$RUNNER_TEMP/soccercal.log"
+      - name: Publish calendar changes
+        run: |
+          if git diff --quiet -- soccer-calendar.ics; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh soccer fixtures' -- soccer-calendar.ics
+          git push origin HEAD:main

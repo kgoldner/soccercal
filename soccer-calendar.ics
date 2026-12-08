@@ -2311,7 +2311,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:93b01ed625f22e098510644c@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401882763
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261208T003455Z
 SUMMARY:Deportivo vs Real Madrid
 CATEGORIES:LaLiga
 DTSTART;TZID=America/New_York:20261220T150000
@@ -2321,13 +2321,13 @@ DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
  ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
  n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
  e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshe
- d daily.
+  weeks.\nESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture
+  feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:f2440fcff99d
+X-SOCCERCAL-FP:88be42ada3e5
 END:VEVENT
 BEGIN:VEVENT
 UID:85e5e7d6350085bd180574e7@soccer-calendar.local
@@ -2541,6 +2541,44 @@ TRANSP:TRANSPARENT
 SEQUENCE:2
 X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:dca2aacd47ff
+END:VEVENT
+BEGIN:VEVENT
+UID:b671964da8b8c3725eaa5d5f@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401939126
+DTSTAMP:20261208T003455Z
+SUMMARY:Bradford City vs Arsenal
+CATEGORIES:FA Cup
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T120000
+LOCATION:Valley Parade\, Bradford\, England
+DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
+ tream in the U.S. on ESPN Unlimited\, with selected ties on ESPN linear ne
+ tworks.\nReplay: On demand in the ESPN app after the final whistle - no re
+ cording needed. Replays typically stay up for about three to four weeks.\n
+ Source: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:eng.fa
+X-SOCCERCAL-FP:3288cb113a24
+END:VEVENT
+BEGIN:VEVENT
+UID:15ff12b467d3a78b2a587f4b@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401938981
+DTSTAMP:20261208T003455Z
+SUMMARY:Exeter City vs Manchester City
+CATEGORIES:FA Cup
+DTSTART;TZID=America/New_York:20270109T100000
+DTEND;TZID=America/New_York:20270109T120000
+LOCATION:St James Park\, Exeter\, England
+DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
+ tream in the U.S. on ESPN Unlimited\, with selected ties on ESPN linear ne
+ tworks.\nReplay: On demand in the ESPN app after the final whistle - no re
+ cording needed. Replays typically stay up for about three to four weeks.\n
+ Source: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:eng.fa
+X-SOCCERCAL-FP:a3f8c1d760f5
 END:VEVENT
 BEGIN:VEVENT
 UID:0c611aacb1e5a8718fc6f72e@soccer-calendar.local
@@ -3046,22 +3084,23 @@ X-SOCCERCAL-FP:45e397a3f4d2
 END:VEVENT
 BEGIN:VEVENT
 UID:6a2d719f15ac033b8218b190@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401892163
+DTSTAMP:20261208T003455Z
 SUMMARY:Barcelona vs Atlético Madrid
 CATEGORIES:Supercopa de España
-DTSTART;TZID=America/New_York:20270202T150000
-DTEND;TZID=America/New_York:20270202T170000
-LOCATION:Atatürk Olimpiyat\, Istanbul\, Türkiye
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SOCCERCAL-COMP:esp.super_cup
+DTSTART;TZID=America/New_York:20270202T140000
+DTEND;TZID=America/New_York:20270202T160000
+LOCATION:Şükrü Saracoğlu Stadium\, Istanbul\, Türkiye
 DESCRIPTION:Competition: Supercopa de España\nU.S. streaming/broadcast: Su
  percopa de España airs in the U.S. on ESPN Unlimited (ESPN+/ESPN Deportes
  ).\nReplay: On demand in the ESPN app after the final whistle - no recordi
- ng needed. Replays typically stay up for about three to four weeks.\nSched
- ule note: kickoff time not yet confirmed\; verify closer to the date.\nSou
- rce: ESPN fixture feed\, refreshed daily.
-DTSTAMP:20261010T120301Z
-SEQUENCE:2
+ ng needed. Replays typically stay up for about three to four weeks.\nSourc
+ e: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:esp.super_cup
+X-SOCCERCAL-FP:67876bd287e4
 END:VEVENT
 BEGIN:VEVENT
 UID:43093bd1936b8cc93251b4e6@soccer-calendar.local
@@ -3081,6 +3120,25 @@ DESCRIPTION:Competition: Supercopa de España\nU.S. streaming/broadcast: Su
  rce: ESPN fixture feed\, refreshed daily.
 DTSTAMP:20261010T120301Z
 SEQUENCE:2
+END:VEVENT
+BEGIN:VEVENT
+UID:dec2a03c2ec95a8aaa14c297@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401892164
+DTSTAMP:20261208T003455Z
+SUMMARY:Real Sociedad vs Real Madrid
+CATEGORIES:Supercopa de España
+DTSTART;TZID=America/New_York:20270203T140000
+DTEND;TZID=America/New_York:20270203T160000
+LOCATION:Vodafone Park\, Istanbul\, Türkiye
+DESCRIPTION:Competition: Supercopa de España\nU.S. streaming/broadcast: Su
+ percopa de España airs in the U.S. on ESPN Unlimited (ESPN+/ESPN Deportes
+ ).\nReplay: On demand in the ESPN app after the final whistle - no recordi
+ ng needed. Replays typically stay up for about three to four weeks.\nSourc
+ e: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:esp.super_cup
+X-SOCCERCAL-FP:4f6003a877f0
 END:VEVENT
 BEGIN:VEVENT
 UID:42ddcccc03b7d293296f19d4@soccer-calendar.local
@@ -4212,5 +4270,165 @@ TRANSP:TRANSPARENT
 SEQUENCE:2
 X-SOCCERCAL-COMP:esp.1
 X-SOCCERCAL-FP:b81c5c749fcb
+END:VEVENT
+BEGIN:VEVENT
+UID:d4d235df56b62e255423189f@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401939016
+DTSTAMP:20261208T003455Z
+SUMMARY:Kosovo vs Croatia
+CATEGORIES:UEFA Euro Qualifying
+DTSTART;TZID=America/New_York:20270612T144500
+DTEND;TZID=America/New_York:20270612T164500
+DESCRIPTION:Competition: UEFA Euro Qualifying\nU.S. streaming/broadcast: Fo
+ x Sports holds the U.S. rights\; most midweek fixtures stream via Fox's su
+ b-licensing partners\, with marquee matches on FS1/FS2. Spanish-language c
+ overage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer 
+ coverage on demand\; if this one lands only on FS1/FS2 through a pay-TV pa
+ ckage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSo
+ urce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.euroq
+X-SOCCERCAL-FP:39ace405be04
+END:VEVENT
+BEGIN:VEVENT
+UID:88ac4262f7bb2cf8bcd77bc7@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401939026
+DTSTAMP:20261208T003455Z
+SUMMARY:Croatia vs Gibraltar
+CATEGORIES:UEFA Euro Qualifying
+DTSTART;TZID=America/New_York:20270615T144500
+DTEND;TZID=America/New_York:20270615T164500
+DESCRIPTION:Competition: UEFA Euro Qualifying\nU.S. streaming/broadcast: Fo
+ x Sports holds the U.S. rights\; most midweek fixtures stream via Fox's su
+ b-licensing partners\, with marquee matches on FS1/FS2. Spanish-language c
+ overage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer 
+ coverage on demand\; if this one lands only on FS1/FS2 through a pay-TV pa
+ ckage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSo
+ urce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.euroq
+X-SOCCERCAL-FP:aa38bcea26be
+END:VEVENT
+BEGIN:VEVENT
+UID:f50c0f2336a03463858c0e4f@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401939060
+DTSTAMP:20261208T003455Z
+SUMMARY:Moldova vs Croatia
+CATEGORIES:UEFA Euro Qualifying
+DTSTART;TZID=America/New_York:20270924T144500
+DTEND;TZID=America/New_York:20270924T164500
+DESCRIPTION:Competition: UEFA Euro Qualifying\nU.S. streaming/broadcast: Fo
+ x Sports holds the U.S. rights\; most midweek fixtures stream via Fox's su
+ b-licensing partners\, with marquee matches on FS1/FS2. Spanish-language c
+ overage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer 
+ coverage on demand\; if this one lands only on FS1/FS2 through a pay-TV pa
+ ckage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSo
+ urce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.euroq
+X-SOCCERCAL-FP:a8e8249aac9d
+END:VEVENT
+BEGIN:VEVENT
+UID:697fe9dd9387c8eaeb5e1b5e@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401938965
+DTSTAMP:20261208T003455Z
+SUMMARY:Croatia vs Austria
+CATEGORIES:UEFA Euro Qualifying
+DTSTART;TZID=America/New_York:20270927T144500
+DTEND;TZID=America/New_York:20270927T164500
+DESCRIPTION:Competition: UEFA Euro Qualifying\nU.S. streaming/broadcast: Fo
+ x Sports holds the U.S. rights\; most midweek fixtures stream via Fox's su
+ b-licensing partners\, with marquee matches on FS1/FS2. Spanish-language c
+ overage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer 
+ coverage on demand\; if this one lands only on FS1/FS2 through a pay-TV pa
+ ckage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSo
+ urce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.euroq
+X-SOCCERCAL-FP:4ed4216f3554
+END:VEVENT
+BEGIN:VEVENT
+UID:153ffd8209a1abc49b7fc1d9@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401939077
+DTSTAMP:20261208T003455Z
+SUMMARY:Croatia vs Kosovo
+CATEGORIES:UEFA Euro Qualifying
+DTSTART;TZID=America/New_York:20271001T144500
+DTEND;TZID=America/New_York:20271001T164500
+DESCRIPTION:Competition: UEFA Euro Qualifying\nU.S. streaming/broadcast: Fo
+ x Sports holds the U.S. rights\; most midweek fixtures stream via Fox's su
+ b-licensing partners\, with marquee matches on FS1/FS2. Spanish-language c
+ overage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer 
+ coverage on demand\; if this one lands only on FS1/FS2 through a pay-TV pa
+ ckage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSo
+ urce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.euroq
+X-SOCCERCAL-FP:7cb8717b956c
+END:VEVENT
+BEGIN:VEVENT
+UID:bc520801ae1e316fad4e352a@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401938934
+DTSTAMP:20261208T003455Z
+SUMMARY:Austria vs Croatia
+CATEGORIES:UEFA Euro Qualifying
+DTSTART;TZID=America/New_York:20271004T144500
+DTEND;TZID=America/New_York:20271004T164500
+DESCRIPTION:Competition: UEFA Euro Qualifying\nU.S. streaming/broadcast: Fo
+ x Sports holds the U.S. rights\; most midweek fixtures stream via Fox's su
+ b-licensing partners\, with marquee matches on FS1/FS2. Spanish-language c
+ overage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer 
+ coverage on demand\; if this one lands only on FS1/FS2 through a pay-TV pa
+ ckage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSo
+ urce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.euroq
+X-SOCCERCAL-FP:2531a69b0796
+END:VEVENT
+BEGIN:VEVENT
+UID:cb755ef6636f38c8c7cbd24b@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401939105
+DTSTAMP:20261208T003455Z
+SUMMARY:Gibraltar vs Croatia
+CATEGORIES:UEFA Euro Qualifying
+DTSTART;TZID=America/New_York:20271111T144500
+DTEND;TZID=America/New_York:20271111T164500
+DESCRIPTION:Competition: UEFA Euro Qualifying\nU.S. streaming/broadcast: Fo
+ x Sports holds the U.S. rights\; most midweek fixtures stream via Fox's su
+ b-licensing partners\, with marquee matches on FS1/FS2. Spanish-language c
+ overage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer 
+ coverage on demand\; if this one lands only on FS1/FS2 through a pay-TV pa
+ ckage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSo
+ urce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.euroq
+X-SOCCERCAL-FP:563f847191c9
+END:VEVENT
+BEGIN:VEVENT
+UID:6438900edf74b17042048e20@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401938941
+DTSTAMP:20261208T003455Z
+SUMMARY:Croatia vs Moldova
+CATEGORIES:UEFA Euro Qualifying
+DTSTART;TZID=America/New_York:20271114T090000
+DTEND;TZID=America/New_York:20271114T110000
+DESCRIPTION:Competition: UEFA Euro Qualifying\nU.S. streaming/broadcast: Fo
+ x Sports holds the U.S. rights\; most midweek fixtures stream via Fox's su
+ b-licensing partners\, with marquee matches on FS1/FS2. Spanish-language c
+ overage on ViX/Telemundo.\nReplay: Fox's streaming app carries its soccer 
+ coverage on demand\; if this one lands only on FS1/FS2 through a pay-TV pa
+ ckage\, set a DVR recording (Hulu + Live TV or similar) to rewatch it.\nSo
+ urce: ESPN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:uefa.euroq
+X-SOCCERCAL-FP:074541685ad8
 END:VEVENT
 END:VCALENDAR

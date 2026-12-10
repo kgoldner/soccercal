@@ -2136,7 +2136,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b827573825b1fd1ecaf3fcae@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878742
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261210T013414Z
 SUMMARY:Manchester City vs Chelsea
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20261212T123000
@@ -2149,18 +2149,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: NBC
+ \, Tele\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:833f6ccc60d7
+X-SOCCERCAL-FP:ad1998f20c00
 END:VEVENT
 BEGIN:VEVENT
 UID:681b747ae0a22ca30ada57c5@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878746
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261210T013414Z
 SUMMARY:Arsenal vs AFC Bournemouth
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20261213T090000
@@ -2173,13 +2173,13 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: Pea
+ cock\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:d1657f0b41e4
+X-SOCCERCAL-FP:e7e1db63ab3c
 END:VEVENT
 BEGIN:VEVENT
 UID:f8efc51321407db965081549@soccer-calendar.local

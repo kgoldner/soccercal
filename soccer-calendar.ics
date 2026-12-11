@@ -2244,7 +2244,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c20744338b1ed6b8814365c5@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401938083
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261211T042904Z
 SUMMARY:Real Ávila vs Real Madrid
 CATEGORIES:Copa del Rey
 DTSTART;TZID=America/New_York:20261217T150000
@@ -2253,12 +2253,13 @@ LOCATION:Municipal Adolfo Suárez\, Ávila\, Spain
 DESCRIPTION:Competition: Copa del Rey\nU.S. streaming/broadcast: Copa del R
  ey streams in the U.S. on ESPN Unlimited.\nReplay: On demand in the ESPN a
  pp after the final whistle - no recording needed. Replays typically stay u
- p for about three to four weeks.\nESPN-listed carriers: ESPN+\nSource: ESP
- N fixture feed\, refreshed daily.
+ p for about three to four weeks.\nESPN-listed carriers: ESPN Deportes\, ES
+ PN+\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:esp.copa_del_rey
-X-SOCCERCAL-FP:493f41d4f616
+X-SOCCERCAL-FP:c5098d2981ec
 END:VEVENT
 BEGIN:VEVENT
 UID:ebeb798c26304dbd2dcea006@soccer-calendar.local
@@ -3611,11 +3612,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:f683975f59dbae9a271b70ed@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401936091
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261211T042904Z
 SUMMARY:Norway vs England
 CATEGORIES:UEFA Nations League
 DTSTART;TZID=America/New_York:20270327T130000
 DTEND;TZID=America/New_York:20270327T150000
+LOCATION:Ullevaal Stadion\, Oslo\, Norway
 DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
   Sports holds the U.S. rights\; most midweek fixtures stream via Fox's sub
  -licensing partners\, with marquee matches on FS1/FS2. Spanish-language co
@@ -3625,17 +3627,19 @@ DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
  rce: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:uefa.nations
-X-SOCCERCAL-FP:e303d076c8ff
+X-SOCCERCAL-FP:e66c6406e510
 END:VEVENT
 BEGIN:VEVENT
 UID:36a864993d9dbae56656c5ff@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401936098
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261211T042904Z
 SUMMARY:Republic of Ireland vs Croatia
 CATEGORIES:UEFA Nations League
 DTSTART;TZID=America/New_York:20270327T154500
 DTEND;TZID=America/New_York:20270327T174500
+LOCATION:Aviva Stadium\, Dublin
 DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
   Sports holds the U.S. rights\; most midweek fixtures stream via Fox's sub
  -licensing partners\, with marquee matches on FS1/FS2. Spanish-language co
@@ -3645,17 +3649,19 @@ DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
  rce: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:uefa.nations
-X-SOCCERCAL-FP:a292e205934a
+X-SOCCERCAL-FP:2de7f0f10adf
 END:VEVENT
 BEGIN:VEVENT
 UID:4d5ba264b688de9da153a62b@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401936085
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261211T042904Z
 SUMMARY:Croatia vs Republic of Ireland
 CATEGORIES:UEFA Nations League
 DTSTART;TZID=America/New_York:20270330T144500
 DTEND;TZID=America/New_York:20270330T164500
+LOCATION:Stadion Poljud\, Split\, Croatia
 DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
   Sports holds the U.S. rights\; most midweek fixtures stream via Fox's sub
  -licensing partners\, with marquee matches on FS1/FS2. Spanish-language co
@@ -3665,8 +3671,9 @@ DESCRIPTION:Competition: UEFA Nations League\nU.S. streaming/broadcast: Fox
  rce: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:uefa.nations
-X-SOCCERCAL-FP:c28258bdfa08
+X-SOCCERCAL-FP:055bc8b990c4
 END:VEVENT
 BEGIN:VEVENT
 UID:b55715334c4e8335596856ba@soccer-calendar.local

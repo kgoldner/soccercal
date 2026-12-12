@@ -2224,7 +2224,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:91a90e6eb93040f1278dab3a@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401931554
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261212T041840Z
 SUMMARY:Paris Saint-Germain vs TBD Away
 CATEGORIES:FIFA Intercontinental Cup
 DTSTART;TZID=America/New_York:20261216T110000
@@ -2235,11 +2235,13 @@ DESCRIPTION:Competition: FIFA Intercontinental Cup\nU.S. streaming/broadcas
  on linear partners\; confirm nearer the tournament.\nReplay: Depends on wh
  ich carrier picks the match up. If it lands on a streaming service you sub
  scribe to\, expect an on-demand replay\; if it airs only on a linear chann
- el\, record it to rewatch.\nSource: ESPN fixture feed\, refreshed daily.
+ el\, record it to rewatch.\nESPN-listed carriers: beIn Sports\nSource: ESP
+ N fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:fifa.intercontinental_cup
-X-SOCCERCAL-FP:d6c2d0865472
+X-SOCCERCAL-FP:d8fc52f54af2
 END:VEVENT
 BEGIN:VEVENT
 UID:c20744338b1ed6b8814365c5@soccer-calendar.local
@@ -2546,11 +2548,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b671964da8b8c3725eaa5d5f@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401939126
-DTSTAMP:20261208T003455Z
+DTSTAMP:20261212T041840Z
 SUMMARY:Bradford City vs Arsenal
 CATEGORIES:FA Cup
-DTSTART;TZID=America/New_York:20270109T100000
-DTEND;TZID=America/New_York:20270109T120000
+DTSTART;TZID=America/New_York:20270108T144500
+DTEND;TZID=America/New_York:20270108T164500
 LOCATION:Valley Parade\, Bradford\, England
 DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
  tream in the U.S. on ESPN Unlimited\, with selected ties on ESPN linear ne
@@ -2559,17 +2561,18 @@ DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
  Source: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:eng.fa
-X-SOCCERCAL-FP:3288cb113a24
+X-SOCCERCAL-FP:ee865211809b
 END:VEVENT
 BEGIN:VEVENT
 UID:15ff12b467d3a78b2a587f4b@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401938981
-DTSTAMP:20261208T003455Z
+DTSTAMP:20261212T041840Z
 SUMMARY:Exeter City vs Manchester City
 CATEGORIES:FA Cup
-DTSTART;TZID=America/New_York:20270109T100000
-DTEND;TZID=America/New_York:20270109T120000
+DTSTART;TZID=America/New_York:20270109T150000
+DTEND;TZID=America/New_York:20270109T170000
 LOCATION:St James Park\, Exeter\, England
 DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
  tream in the U.S. on ESPN Unlimited\, with selected ties on ESPN linear ne
@@ -2578,8 +2581,9 @@ DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
  Source: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:eng.fa
-X-SOCCERCAL-FP:a3f8c1d760f5
+X-SOCCERCAL-FP:af0df1c24da3
 END:VEVENT
 BEGIN:VEVENT
 UID:0c611aacb1e5a8718fc6f72e@soccer-calendar.local
@@ -4317,6 +4321,48 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 X-SOCCERCAL-COMP:uefa.euroq
 X-SOCCERCAL-FP:aa38bcea26be
+END:VEVENT
+BEGIN:VEVENT
+UID:606c0df2d49e3779a30b9166@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401940839
+DTSTAMP:20261212T041840Z
+SUMMARY:Women's: United States vs Republic of Ireland
+CATEGORIES:FIFA Women's World Cup
+DTSTART;TZID=America/New_York:20270704T140000
+DTEND;TZID=America/New_York:20270704T160000
+LOCATION:Arena Castelão\, Fortaleza\, Brazil
+DESCRIPTION:Competition: FIFA Women's World Cup\nU.S. streaming/broadcast: 
+ FIFA Women's World Cup U.S. rights sit with the Fox family (Fox/FS1) in En
+ glish and Telemundo/Peacock in Spanish.\nReplay: Fox's streaming app carri
+ es matches on demand in English and Peacock carries the Telemundo feed in 
+ Spanish. No recording needed.\nSchedule note: kickoff time not yet confirm
+ ed\; verify closer to the date.\nSource: ESPN fixture feed\, refreshed dai
+ ly.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:fifa.wwc
+X-SOCCERCAL-FP:9e437d43aa88
+END:VEVENT
+BEGIN:VEVENT
+UID:2fdfacc5a841d277f957a8a7@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401940813
+DTSTAMP:20261212T041840Z
+SUMMARY:Women's: Sweden vs United States
+CATEGORIES:FIFA Women's World Cup
+DTSTART;TZID=America/New_York:20270708T140000
+DTEND;TZID=America/New_York:20270708T160000
+LOCATION:Arena BRB Mané Garrincha\, Brasília\, Brazil
+DESCRIPTION:Competition: FIFA Women's World Cup\nU.S. streaming/broadcast: 
+ FIFA Women's World Cup U.S. rights sit with the Fox family (Fox/FS1) in En
+ glish and Telemundo/Peacock in Spanish.\nReplay: Fox's streaming app carri
+ es matches on demand in English and Peacock carries the Telemundo feed in 
+ Spanish. No recording needed.\nSchedule note: kickoff time not yet confirm
+ ed\; verify closer to the date.\nSource: ESPN fixture feed\, refreshed dai
+ ly.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:fifa.wwc
+X-SOCCERCAL-FP:171c06dcb3d7
 END:VEVENT
 BEGIN:VEVENT
 UID:f50c0f2336a03463858c0e4f@soccer-calendar.local

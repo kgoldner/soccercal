@@ -2266,7 +2266,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ebeb798c26304dbd2dcea006@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879199
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261216T050442Z
 SUMMARY:Manchester City vs Hull City
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20261219T100000
@@ -2279,18 +2279,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: Pea
+ cock\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:585cfa13285c
+X-SOCCERCAL-FP:649c967d9dd1
 END:VEVENT
 BEGIN:VEVENT
 UID:8b5312822a5fa707fc873fd9@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879204
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261216T050442Z
 SUMMARY:Arsenal vs Manchester United
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20261220T113000
@@ -2303,13 +2303,13 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: NBC
+ \, Tele\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:96d65e934c0f
+X-SOCCERCAL-FP:65217cf21fbe
 END:VEVENT
 BEGIN:VEVENT
 UID:93b01ed625f22e098510644c@soccer-calendar.local
@@ -2455,7 +2455,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2e9cc7e3656075f66514c1a0@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401882749
-DTSTAMP:20261206T192214Z
+DTSTAMP:20261216T050442Z
 SUMMARY:Real Madrid vs Getafe
 CATEGORIES:LaLiga
 DTSTART;TZID=America/New_York:20270103T101500
@@ -2465,13 +2465,13 @@ DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
  ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
  n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
  e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshe
- d daily.
+  weeks.\nESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture
+  feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:9d2b4780e7ab
+X-SOCCERCAL-FP:8a1b5df282f6
 END:VEVENT
 BEGIN:VEVENT
 UID:063f3188a8c05dce8a01a1bb@soccer-calendar.local

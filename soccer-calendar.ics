@@ -2566,6 +2566,27 @@ X-SOCCERCAL-COMP:eng.fa
 X-SOCCERCAL-FP:ee865211809b
 END:VEVENT
 BEGIN:VEVENT
+UID:0c611aacb1e5a8718fc6f72e@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401882739
+DTSTAMP:20261216T202027Z
+SUMMARY:Real Madrid vs Levante
+CATEGORIES:LaLiga
+DTSTART;TZID=America/New_York:20270109T150000
+DTEND;TZID=America/New_York:20270109T170000
+LOCATION:Santiago Bernabéu\, Madrid\, Spain
+DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
+ ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
+ n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
+ e - no recording needed. Replays typically stay up for about three to four
+  weeks.\nESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshe
+ d daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:esp.1
+X-SOCCERCAL-FP:914d7d4ab2c8
+END:VEVENT
+BEGIN:VEVENT
 UID:15ff12b467d3a78b2a587f4b@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401938981
 DTSTAMP:20261212T041840Z
@@ -2584,28 +2605,6 @@ TRANSP:TRANSPARENT
 SEQUENCE:1
 X-SOCCERCAL-COMP:eng.fa
 X-SOCCERCAL-FP:af0df1c24da3
-END:VEVENT
-BEGIN:VEVENT
-UID:0c611aacb1e5a8718fc6f72e@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401882739
-DTSTAMP:20261011T111611Z
-SUMMARY:Real Madrid vs Levante
-CATEGORIES:LaLiga
-DTSTART;TZID=America/New_York:20270110T150000
-DTEND;TZID=America/New_York:20270110T170000
-LOCATION:Santiago Bernabéu\, Madrid\, Spain
-DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
- ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
- n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
- e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:6663a11720dd
 END:VEVENT
 BEGIN:VEVENT
 UID:af0a0daba14c394823c2000a@soccer-calendar.local

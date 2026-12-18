@@ -2522,6 +2522,26 @@ X-SOCCERCAL-COMP:eng.1
 X-SOCCERCAL-FP:6808138cf9e9
 END:VEVENT
 BEGIN:VEVENT
+UID:711560ebfc379976838670e9@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401945482
+DTSTAMP:20261218T165014Z
+SUMMARY:CE Europa vs Real Madrid
+CATEGORIES:Copa del Rey
+DTSTART;TZID=America/New_York:20270106T150000
+DTEND;TZID=America/New_York:20270106T170000
+LOCATION:Camp Municipal de Futbol Nou Sardenya\, Barcelona\, Spain
+DESCRIPTION:Competition: Copa del Rey\nU.S. streaming/broadcast: Copa del R
+ ey streams in the U.S. on ESPN Unlimited.\nReplay: On demand in the ESPN a
+ pp after the final whistle - no recording needed. Replays typically stay u
+ p for about three to four weeks.\nSchedule note: kickoff time not yet conf
+ irmed\; verify closer to the date.\nSource: ESPN fixture feed\, refreshed 
+ daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:esp.copa_del_rey
+X-SOCCERCAL-FP:bfa6d3c4f891
+END:VEVENT
+BEGIN:VEVENT
 UID:d8a0bbe5be4a02c111095e2f@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879171
 DTSTAMP:20261011T111611Z
@@ -2605,6 +2625,26 @@ TRANSP:TRANSPARENT
 SEQUENCE:1
 X-SOCCERCAL-COMP:eng.fa
 X-SOCCERCAL-FP:af0df1c24da3
+END:VEVENT
+BEGIN:VEVENT
+UID:6067e4fadbca41675535187b@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401945365
+DTSTAMP:20261218T165014Z
+SUMMARY:Everton vs Manchester City
+CATEGORIES:Carabao Cup
+DTSTART;TZID=America/New_York:20270112T150000
+DTEND;TZID=America/New_York:20270112T170000
+LOCATION:Hill Dickinson Stadium\, Liverpool\, England
+DESCRIPTION:Competition: Carabao Cup\nU.S. streaming/broadcast: Carabao Cup
+  (EFL Cup) matches stream in the U.S. on Paramount+.\nReplay: On demand on
+  Paramount+ almost immediately after the final whistle\, on any plan - no 
+ recording needed. Condensed replays are posted alongside it.\nSchedule not
+ e: kickoff time not yet confirmed\; verify closer to the date.\nSource: ES
+ PN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:eng.league_cup
+X-SOCCERCAL-FP:b7bfb6f9ebc3
 END:VEVENT
 BEGIN:VEVENT
 UID:af0a0daba14c394823c2000a@soccer-calendar.local
@@ -3125,6 +3165,26 @@ TRANSP:TRANSPARENT
 SEQUENCE:3
 X-SOCCERCAL-COMP:esp.super_cup
 X-SOCCERCAL-FP:67876bd287e4
+END:VEVENT
+BEGIN:VEVENT
+UID:4181b87217888bc1df6e0a5d@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401945377
+DTSTAMP:20261218T165014Z
+SUMMARY:Manchester City vs Everton
+CATEGORIES:Carabao Cup
+DTSTART;TZID=America/New_York:20270202T150000
+DTEND;TZID=America/New_York:20270202T170000
+LOCATION:Etihad Stadium\, Manchester\, England
+DESCRIPTION:Competition: Carabao Cup\nU.S. streaming/broadcast: Carabao Cup
+  (EFL Cup) matches stream in the U.S. on Paramount+.\nReplay: On demand on
+  Paramount+ almost immediately after the final whistle\, on any plan - no 
+ recording needed. Condensed replays are posted alongside it.\nSchedule not
+ e: kickoff time not yet confirmed\; verify closer to the date.\nSource: ES
+ PN fixture feed\, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-SOCCERCAL-COMP:eng.league_cup
+X-SOCCERCAL-FP:91cd24285545
 END:VEVENT
 BEGIN:VEVENT
 UID:43093bd1936b8cc93251b4e6@soccer-calendar.local

@@ -2568,7 +2568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b671964da8b8c3725eaa5d5f@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401939126
-DTSTAMP:20261212T041840Z
+DTSTAMP:20261221T201743Z
 SUMMARY:Bradford City vs Arsenal
 CATEGORIES:FA Cup
 DTSTART;TZID=America/New_York:20270108T144500
@@ -2578,12 +2578,13 @@ DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
  tream in the U.S. on ESPN Unlimited\, with selected ties on ESPN linear ne
  tworks.\nReplay: On demand in the ESPN app after the final whistle - no re
  cording needed. Replays typically stay up for about three to four weeks.\n
- Source: ESPN fixture feed\, refreshed daily.
+ ESPN-listed carriers: ESPN Deportes\nSource: ESPN fixture feed\, refreshed
+  daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 X-SOCCERCAL-COMP:eng.fa
-X-SOCCERCAL-FP:ee865211809b
+X-SOCCERCAL-FP:47cd4d4c583d
 END:VEVENT
 BEGIN:VEVENT
 UID:0c611aacb1e5a8718fc6f72e@soccer-calendar.local

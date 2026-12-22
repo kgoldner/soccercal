@@ -2524,7 +2524,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:711560ebfc379976838670e9@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401945482
-DTSTAMP:20261218T165014Z
+DTSTAMP:20261222T175952Z
 SUMMARY:CE Europa vs Real Madrid
 CATEGORIES:Copa del Rey
 DTSTART;TZID=America/New_York:20270106T150000
@@ -2533,13 +2533,13 @@ LOCATION:Camp Municipal de Futbol Nou Sardenya\, Barcelona\, Spain
 DESCRIPTION:Competition: Copa del Rey\nU.S. streaming/broadcast: Copa del R
  ey streams in the U.S. on ESPN Unlimited.\nReplay: On demand in the ESPN a
  pp after the final whistle - no recording needed. Replays typically stay u
- p for about three to four weeks.\nSchedule note: kickoff time not yet conf
- irmed\; verify closer to the date.\nSource: ESPN fixture feed\, refreshed 
- daily.
+ p for about three to four weeks.\nESPN-listed carriers: ESPN+\nSource: ESP
+ N fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:esp.copa_del_rey
-X-SOCCERCAL-FP:bfa6d3c4f891
+X-SOCCERCAL-FP:1bb973ded7c0
 END:VEVENT
 BEGIN:VEVENT
 UID:d8a0bbe5be4a02c111095e2f@soccer-calendar.local
@@ -2568,7 +2568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b671964da8b8c3725eaa5d5f@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401939126
-DTSTAMP:20261221T201743Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Bradford City vs Arsenal
 CATEGORIES:FA Cup
 DTSTART;TZID=America/New_York:20270108T144500
@@ -2578,13 +2578,13 @@ DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
  tream in the U.S. on ESPN Unlimited\, with selected ties on ESPN linear ne
  tworks.\nReplay: On demand in the ESPN app after the final whistle - no re
  cording needed. Replays typically stay up for about three to four weeks.\n
- ESPN-listed carriers: ESPN Deportes\nSource: ESPN fixture feed\, refreshed
-  daily.
+ ESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture feed\, r
+ efreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.fa
-X-SOCCERCAL-FP:47cd4d4c583d
+X-SOCCERCAL-FP:03d6e9518485
 END:VEVENT
 BEGIN:VEVENT
 UID:0c611aacb1e5a8718fc6f72e@soccer-calendar.local
@@ -2610,7 +2610,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:15ff12b467d3a78b2a587f4b@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401938981
-DTSTAMP:20261212T041840Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Exeter City vs Manchester City
 CATEGORIES:FA Cup
 DTSTART;TZID=America/New_York:20270109T150000
@@ -2620,17 +2620,17 @@ DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
  tream in the U.S. on ESPN Unlimited\, with selected ties on ESPN linear ne
  tworks.\nReplay: On demand in the ESPN app after the final whistle - no re
  cording needed. Replays typically stay up for about three to four weeks.\n
- Source: ESPN fixture feed\, refreshed daily.
+ ESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:1
+SEQUENCE:2
 X-SOCCERCAL-COMP:eng.fa
-X-SOCCERCAL-FP:af0df1c24da3
+X-SOCCERCAL-FP:79d50385e308
 END:VEVENT
 BEGIN:VEVENT
 UID:6067e4fadbca41675535187b@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401945365
-DTSTAMP:20261218T165014Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Everton vs Manchester City
 CATEGORIES:Carabao Cup
 DTSTART;TZID=America/New_York:20270112T150000
@@ -2639,13 +2639,13 @@ LOCATION:Hill Dickinson Stadium\, Liverpool\, England
 DESCRIPTION:Competition: Carabao Cup\nU.S. streaming/broadcast: Carabao Cup
   (EFL Cup) matches stream in the U.S. on Paramount+.\nReplay: On demand on
   Paramount+ almost immediately after the final whistle\, on any plan - no 
- recording needed. Condensed replays are posted alongside it.\nSchedule not
- e: kickoff time not yet confirmed\; verify closer to the date.\nSource: ES
- PN fixture feed\, refreshed daily.
+ recording needed. Condensed replays are posted alongside it.\nSource: ESPN
+  fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+SEQUENCE:1
 X-SOCCERCAL-COMP:eng.league_cup
-X-SOCCERCAL-FP:b7bfb6f9ebc3
+X-SOCCERCAL-FP:2cb08439c152
 END:VEVENT
 BEGIN:VEVENT
 UID:af0a0daba14c394823c2000a@soccer-calendar.local
@@ -3168,26 +3168,6 @@ X-SOCCERCAL-COMP:esp.super_cup
 X-SOCCERCAL-FP:67876bd287e4
 END:VEVENT
 BEGIN:VEVENT
-UID:4181b87217888bc1df6e0a5d@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401945377
-DTSTAMP:20261218T165014Z
-SUMMARY:Manchester City vs Everton
-CATEGORIES:Carabao Cup
-DTSTART;TZID=America/New_York:20270202T150000
-DTEND;TZID=America/New_York:20270202T170000
-LOCATION:Etihad Stadium\, Manchester\, England
-DESCRIPTION:Competition: Carabao Cup\nU.S. streaming/broadcast: Carabao Cup
-  (EFL Cup) matches stream in the U.S. on Paramount+.\nReplay: On demand on
-  Paramount+ almost immediately after the final whistle\, on any plan - no 
- recording needed. Condensed replays are posted alongside it.\nSchedule not
- e: kickoff time not yet confirmed\; verify closer to the date.\nSource: ES
- PN fixture feed\, refreshed daily.
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-X-SOCCERCAL-COMP:eng.league_cup
-X-SOCCERCAL-FP:91cd24285545
-END:VEVENT
-BEGIN:VEVENT
 UID:43093bd1936b8cc93251b4e6@soccer-calendar.local
 SUMMARY:Real Sociedad vs Real Madrid
 CATEGORIES:Supercopa de España
@@ -3226,37 +3206,33 @@ X-SOCCERCAL-COMP:esp.super_cup
 X-SOCCERCAL-FP:4f6003a877f0
 END:VEVENT
 BEGIN:VEVENT
-UID:42ddcccc03b7d293296f19d4@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401878712
-DTSTAMP:20261011T111611Z
-SUMMARY:Arsenal vs Liverpool
-CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270206T100000
-DTEND;TZID=America/New_York:20270206T120000
-LOCATION:Emirates Stadium\, London\, England
-DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
- Telemundo: availability varies by match\; USA/NBC linear matches can also 
- be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
- to kickoff.\nReplay: Peacock posts full-match replays of matches it stream
- s or that air on NBC\, usually shortly after full time. Matches carried on
-  USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
- rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+UID:4181b87217888bc1df6e0a5d@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401945377
+DTSTAMP:20261222T175952Z
+SUMMARY:Manchester City vs Everton
+CATEGORIES:Carabao Cup
+DTSTART;TZID=America/New_York:20270204T150000
+DTEND;TZID=America/New_York:20270204T170000
+LOCATION:Etihad Stadium\, Manchester\, England
+DESCRIPTION:Competition: Carabao Cup\nU.S. streaming/broadcast: Carabao Cup
+  (EFL Cup) matches stream in the U.S. on Paramount+.\nReplay: On demand on
+  Paramount+ almost immediately after the final whistle\, on any plan - no 
+ recording needed. Condensed replays are posted alongside it.\nSource: ESPN
+  fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
-X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:592545fd678c
+SEQUENCE:1
+X-SOCCERCAL-COMP:eng.league_cup
+X-SOCCERCAL-FP:f2500acae417
 END:VEVENT
 BEGIN:VEVENT
 UID:dab907d4072ce858eee45bbf@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879150
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Fulham vs Manchester City
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270206T100000
-DTEND;TZID=America/New_York:20270206T120000
+DTSTART;TZID=America/New_York:20270207T090000
+DTEND;TZID=America/New_York:20270207T110000
 LOCATION:Craven Cottage\, London\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -3269,19 +3245,19 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:514535803bbe
+X-SOCCERCAL-FP:b49117f6bbf5
 END:VEVENT
 BEGIN:VEVENT
-UID:920fefcb7fecdef68558a970@soccer-calendar.local
-X-SOCCERCAL-ESPN-ID:401878706
-DTSTAMP:20261011T111611Z
-SUMMARY:Ipswich Town vs Arsenal
+UID:42ddcccc03b7d293296f19d4@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401878712
+DTSTAMP:20261222T175952Z
+SUMMARY:Arsenal vs Liverpool
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270210T150000
-DTEND;TZID=America/New_York:20270210T170000
-LOCATION:Portman Road\, Ipswich\, England
+DTSTART;TZID=America/New_York:20270207T113000
+DTEND;TZID=America/New_York:20270207T133000
+LOCATION:Emirates Stadium\, London\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
  be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
@@ -3293,18 +3269,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:995353dbe969
+X-SOCCERCAL-FP:39d36360bdd8
 END:VEVENT
 BEGIN:VEVENT
 UID:8d4f869a7f6f7b3d8319a9ee@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879140
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Tottenham Hotspur vs Manchester City
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270210T150000
-DTEND;TZID=America/New_York:20270210T170000
+DTSTART;TZID=America/New_York:20270210T151500
+DTEND;TZID=America/New_York:20270210T171500
 LOCATION:Tottenham Hotspur Stadium\, London\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -3317,9 +3293,33 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:a567ff06ed76
+X-SOCCERCAL-FP:42eb1e3ba370
+END:VEVENT
+BEGIN:VEVENT
+UID:920fefcb7fecdef68558a970@soccer-calendar.local
+X-SOCCERCAL-ESPN-ID:401878706
+DTSTAMP:20261222T175952Z
+SUMMARY:Ipswich Town vs Arsenal
+CATEGORIES:Premier League
+DTSTART;TZID=America/New_York:20270211T150000
+DTEND;TZID=America/New_York:20270211T170000
+LOCATION:Portman Road\, Ipswich\, England
+DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
+ Telemundo: availability varies by match\; USA/NBC linear matches can also 
+ be watched through Hulu + Live TV. Exact U.S. assignment announced closer 
+ to kickoff.\nReplay: Peacock posts full-match replays of matches it stream
+ s or that air on NBC\, usually shortly after full time. Matches carried on
+  USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
+ rary after the Versant spin-off - for those\, record the linear broadcast 
+ (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
+ \, refreshed daily.
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:3
+X-SOCCERCAL-COMP:eng.1
+X-SOCCERCAL-FP:d3c85bfa6ded
 END:VEVENT
 BEGIN:VEVENT
 UID:68fa8d9e02615eba832a253b@soccer-calendar.local
@@ -3346,11 +3346,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:d9bd78570a3516582a292751@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878705
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Arsenal vs Fulham
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270220T100000
-DTEND;TZID=America/New_York:20270220T120000
+DTSTART;TZID=America/New_York:20270220T073000
+DTEND;TZID=America/New_York:20270220T093000
 LOCATION:Emirates Stadium\, London\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -3363,18 +3363,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:02d80be885d0
+X-SOCCERCAL-FP:3454765aa2cc
 END:VEVENT
 BEGIN:VEVENT
 UID:6fd34008e70969182701a110@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879135
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Manchester City vs Newcastle United
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270220T100000
-DTEND;TZID=America/New_York:20270220T120000
+DTSTART;TZID=America/New_York:20270220T123000
+DTEND;TZID=America/New_York:20270220T143000
 LOCATION:Etihad Stadium\, Manchester\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -3387,9 +3387,9 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:0fd7992686f6
+X-SOCCERCAL-FP:bf3ad8bb4477
 END:VEVENT
 BEGIN:VEVENT
 UID:d5f408eacfc44b0ff8a17e90@soccer-calendar.local
@@ -3416,11 +3416,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:7da5412e9a6acc8eaf1dd704@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878698
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Hull City vs Manchester City
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270227T100000
-DTEND;TZID=America/New_York:20270227T120000
+DTSTART;TZID=America/New_York:20270227T073000
+DTEND;TZID=America/New_York:20270227T093000
 LOCATION:The MKM Stadium\, Hull\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -3433,18 +3433,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:2e94e10b77c7
+X-SOCCERCAL-FP:670ee59e9feb
 END:VEVENT
 BEGIN:VEVENT
 UID:6ff09a1fa60063148d660884@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878697
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261222T175952Z
 SUMMARY:Manchester United vs Arsenal
 CATEGORIES:Premier League
-DTSTART;TZID=America/New_York:20270227T100000
-DTEND;TZID=America/New_York:20270227T120000
+DTSTART;TZID=America/New_York:20270228T113000
+DTEND;TZID=America/New_York:20270228T133000
 LOCATION:Old Trafford\, Manchester\, England
 DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  Telemundo: availability varies by match\; USA/NBC linear matches can also 
@@ -3457,9 +3457,9 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  \, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:42c08cd0a917
+X-SOCCERCAL-FP:1b1e1a96c23a
 END:VEVENT
 BEGIN:VEVENT
 UID:7ef08626c1636e62af19c72a@soccer-calendar.local

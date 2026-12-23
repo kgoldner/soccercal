@@ -2335,7 +2335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:85e5e7d6350085bd180574e7@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878732
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261223T175630Z
 SUMMARY:Newcastle United vs Manchester City
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20261226T150000
@@ -2348,18 +2348,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: NBC
+ \, Tele\, Universo\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:e5c2c268295f
+X-SOCCERCAL-FP:b2a71ed96116
 END:VEVENT
 BEGIN:VEVENT
 UID:1dda7eae378a3342274d5855@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401878735
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261223T175630Z
 SUMMARY:Crystal Palace vs Arsenal
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20261227T140000
@@ -2372,18 +2372,18 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: NBC
+ \, Tele\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:19734d3283af
+X-SOCCERCAL-FP:2ee19a7d3dca
 END:VEVENT
 BEGIN:VEVENT
 UID:797b2b4dcb2e6d69cd096238@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879192
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261223T175630Z
 SUMMARY:Everton vs Manchester City
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20261229T151500
@@ -2396,13 +2396,13 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: USA
+  Net\, Universo\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:7d5f287ceabd
+X-SOCCERCAL-FP:2bf1c8810aa7
 END:VEVENT
 BEGIN:VEVENT
 UID:835e113f95480d70b5fba1d7@soccer-calendar.local

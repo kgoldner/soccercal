@@ -2407,7 +2407,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:835e113f95480d70b5fba1d7@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879191
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261228T213331Z
 SUMMARY:Fulham vs Arsenal
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20261230T143000
@@ -2420,13 +2420,13 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: Pea
+ cock\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:969b1658e966
+X-SOCCERCAL-FP:d46aa42960cf
 END:VEVENT
 BEGIN:VEVENT
 UID:ae8751fc4d393b1bb54822fe@soccer-calendar.local

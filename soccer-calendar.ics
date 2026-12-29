@@ -2568,7 +2568,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b671964da8b8c3725eaa5d5f@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401939126
-DTSTAMP:20261222T175952Z
+DTSTAMP:20261229T185457Z
 SUMMARY:Bradford City vs Arsenal
 CATEGORIES:FA Cup
 DTSTART;TZID=America/New_York:20270108T144500
@@ -2578,13 +2578,13 @@ DESCRIPTION:Competition: FA Cup\nU.S. streaming/broadcast: FA Cup matches s
  tream in the U.S. on ESPN Unlimited\, with selected ties on ESPN linear ne
  tworks.\nReplay: On demand in the ESPN app after the final whistle - no re
  cording needed. Replays typically stay up for about three to four weeks.\n
- ESPN-listed carriers: ESPN Deportes\, ESPN+\nSource: ESPN fixture feed\, r
+ ESPN-listed carriers: ESPN2\, ESPN Deportes\nSource: ESPN fixture feed\, r
  efreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:3
+SEQUENCE:4
 X-SOCCERCAL-COMP:eng.fa
-X-SOCCERCAL-FP:03d6e9518485
+X-SOCCERCAL-FP:e679df550e9e
 END:VEVENT
 BEGIN:VEVENT
 UID:0c611aacb1e5a8718fc6f72e@soccer-calendar.local
@@ -2718,24 +2718,23 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c25dc9f22404fb22e6047589@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401882730
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261229T185457Z
 SUMMARY:Málaga vs Real Madrid
 CATEGORIES:LaLiga
-DTSTART;TZID=America/New_York:20270117T150000
-DTEND;TZID=America/New_York:20270117T170000
+DTSTART;TZID=America/New_York:20270116T150000
+DTEND;TZID=America/New_York:20270116T170000
 LOCATION:La Rosaleda\, Malaga\, Spain
 DESCRIPTION:Competition: LaLiga\nU.S. streaming/broadcast: ESPN Unlimited (
  ESPN+/ESPN Select) is the U.S. home of LaLiga\; select matches simulcast o
  n ESPN Deportes.\nReplay: On demand in the ESPN app after the final whistl
  e - no recording needed. Replays typically stay up for about three to four
-  weeks.\nESPN-listed carriers: ESPN+\nSchedule note: kickoff time not yet 
- confirmed\; verify closer to the date.\nSource: ESPN fixture feed\, refres
- hed daily.
+  weeks.\nESPN-listed carriers: ESPN+\nSource: ESPN fixture feed\, refreshe
+ d daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:esp.1
-X-SOCCERCAL-FP:41dd591096b5
+X-SOCCERCAL-FP:7559941a81d1
 END:VEVENT
 BEGIN:VEVENT
 UID:ad78e253787318581e3966cb@soccer-calendar.local

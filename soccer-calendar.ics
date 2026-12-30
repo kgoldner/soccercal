@@ -2431,7 +2431,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ae8751fc4d393b1bb54822fe@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879185
-DTSTAMP:20261011T111611Z
+DTSTAMP:20261230T232206Z
 SUMMARY:Arsenal vs Ipswich Town
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20270102T100000
@@ -2444,13 +2444,13 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: Pea
+ cock\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:17e05f27bfb1
+X-SOCCERCAL-FP:4b443dbc0300
 END:VEVENT
 BEGIN:VEVENT
 UID:2e9cc7e3656075f66514c1a0@soccer-calendar.local

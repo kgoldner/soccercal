@@ -2476,7 +2476,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:063f3188a8c05dce8a01a1bb@soccer-calendar.local
 X-SOCCERCAL-ESPN-ID:401879180
-DTSTAMP:20261011T111611Z
+DTSTAMP:20270101T185355Z
 SUMMARY:Manchester City vs Tottenham Hotspur
 CATEGORIES:Premier League
 DTSTART;TZID=America/New_York:20270103T113000
@@ -2489,13 +2489,13 @@ DESCRIPTION:Competition: Premier League\nU.S. streaming/broadcast: Peacock/
  s or that air on NBC\, usually shortly after full time. Matches carried on
   USA Network\, CNBC or Syfy are currently absent from Peacock's replay lib
  rary after the Versant spin-off - for those\, record the linear broadcast 
- (DVR via Hulu + Live TV or similar) to rewatch.\nSource: ESPN fixture feed
- \, refreshed daily.
+ (DVR via Hulu + Live TV or similar) to rewatch.\nESPN-listed carriers: Pea
+ cock\nSource: ESPN fixture feed\, refreshed daily.
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-SEQUENCE:2
+SEQUENCE:3
 X-SOCCERCAL-COMP:eng.1
-X-SOCCERCAL-FP:377f22560b3f
+X-SOCCERCAL-FP:640aa842debd
 END:VEVENT
 BEGIN:VEVENT
 UID:57e74b61d884c0da1d07192b@soccer-calendar.local
